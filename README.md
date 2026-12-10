@@ -16,7 +16,7 @@
 ---
 
 ### Tech Stack & Tools
-- **Languages:** Kotlin
+- **Languages:** Java & Kotlin
 - **Frameworks & UI:** Android SDK, Jetpack Compose, Kotlin Multiplatform (KMP)
 - **Tools & Version Control:** Android Studio, Git, GitHub
 
