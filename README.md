@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=2800&lines=Hi!+I+am+Abdullah+Azeem.;+A+modern+Android+App+Developer;+And+a+Kotlin+Multiplatform+enthusias.t;+I+am+from+Pakistan.;+Welcome+to+XOKSIS.;"/>
+  <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=2800&lines=Salam!+I+am+Abdullah+Azeem.;+A+modern+Android+App+Developer.;+A+Kotlin+Multiplatform+enthusiast.;+I+am+from+Pakistan.;+Welcome+to+XOKSIS.;"/>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=xaihof&label=Profile%20views&color=0e75b6&style=flat" alt="xaihof" />
@@ -8,49 +8,20 @@
 
 ---
 
-### 👨‍💻 About Me
-- 🔭 Currently working on **Android Development — Kotlin & Jetpack Compose**
-- 🌱 Currently learning **Kotlin Multiplatform (KMP)**
-- 📫 Reach me at **[abdullahxaihof@gmail.com](mailto:abdullahxaihof@gmail.com)**
+### About Me
+- Currently working on **Android Development — Kotlin & Jetpack Compose**
+- Currently learning **Kotlin Multiplatform (KMP)**
+- Reach me at **[abdullahxaihof@gmail.com](mailto:abdullahxaihof@gmail.com)**
 
 ---
 
-### 🛠 Languages & Tools
-<p align="left">
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="Kotlin" width="42" height="42" />
-  </a>
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="Android" width="42" height="42" />
-  </a>
-  <a href="https://android.com" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="Jetpack Compose" width="42" height="42" />
-  </a>
-  <a href="https://dart.dev" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="42" height="42" />
-  </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-    <img src="https://vectorlogo.zone" alt="Flutter" width="42" height="42" />
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42" />
-  </a>
-  <a href="https://isocpp.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="42" height="42" />
-  </a>
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-    <img src="https://vectorlogo.zone" alt="Git" width="42" height="42" />
-  </a>
-</p>
+### Tech Stack & Tools
+- **Languages:** Kotlin
+- **Frameworks & UI:** Android SDK, Jetpack Compose, Kotlin Multiplatform (KMP)
+- **Tools & Version Control:** Android Studio, Git, GitHub
 
 ---
 
-### 🤝 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/abdullahazeemxaihof" target="_blank" rel="noreferrer">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abdullahxaihof@gmail.com">
-    <img src="https://shields.io" alt="Gmail" />
-  </a>
-</p>
+### Connect with Me
+- **LinkedIn:** [linkedin.com/in/abdullahazeemxaihof](https://linkedin.com/in/abdullahazeemxaihof)
+- **Email:** [abdullahxaihof@gmail.com](mailto:abdullahxaihof@gmail.com)
