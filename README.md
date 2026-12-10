@@ -11,7 +11,6 @@
 ### About Me
 - Currently working on **Android Development — Kotlin & Jetpack Compose**
 - Learning **Kotlin Multiplatform (KMP)**
-- Reach me at **[abdullahxaihof@gmail.com](mailto:abdullahxaihof@gmail.com)**
 
 ---
 
