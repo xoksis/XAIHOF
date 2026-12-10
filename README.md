@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://demolab.com." alt="Typing SVG" />
+  <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=3500&lines=Hi!;+I+am+Abdullah+Azeem.;+Welcome+to+XOKSIS.;"/>
 
-  <h3>A passionate Android and iOS Application Developer from Pakistan.</h3>
+  <h3>A passionate Modern Android App developer from Pakistan.</h3>
 
   <p>
-    <img src="https://komarev.com" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=xaihof&label=Profile%20views&color=0e75b6&style=flat" alt="xaihof" />
   </p>
 </div>
 
