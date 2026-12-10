@@ -1,4 +1,4 @@
-<div align="left">
+<div>
   <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=2800&lines=Salam!+Welcome+to+XOKSIS.;+I+am+Abdullah+Azeem.;+A+modern+Android+App+Developer;+and+a+Kotlin+Multiplatform+enthusiast.;+I+am+from+Pakistan.;"/>
 
   <p>
