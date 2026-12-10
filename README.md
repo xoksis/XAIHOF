@@ -1,7 +1,7 @@
-<div align="Left">
-  <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=3500&lines=Hi!;+I+am+Abdullah+Azeem.;+Welcome+to+XOKSIS.;"/>
+<div align="center">
+  <img src="http://readme-typing-svg.herokuapp.com/?font=Righteous&size=35center=true&vCenter=true&width=700&height=70&duration=3500&lines=Hi!;+I+am+Abdullah+Azeem.;+A+modern+Android+App+Developer+and+Kotlin+Multiplatform+enthusiast+from+Pakistan+XOKSIS.;+Welcome+to+XOKSIS.;"/>
 
-  <h3>A passionate Modern Android App developer from Pakistan.</h3>
+  <h3>A Modern Android App developer and Kotlin Multiplatform enthusiast from Pakistan.</h3>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=xaihof&label=Profile%20views&color=0e75b6&style=flat" alt="xaihof" />
